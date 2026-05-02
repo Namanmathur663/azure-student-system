@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}About Azure | Azure Student System{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card shadow border-0">
+            <div class="card-header bg-primary text-white">
+                <h3 class="mb-0">☁️ Microsoft Azure & This Project</h3>
+            </div>
+            <div class="card-body">
+                <h5 class="text-primary">Experiment 3: Deploy Flask Web App on Azure</h5>
+                <p class="lead">This <strong>Student Management System</strong> demonstrates deployment to <strong>Microsoft Azure App Service</strong>.</p>
+
+                <hr>
+                
+                <h5>☁️ Azure Services Used</h5>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>Azure App Service</strong> - Hosts Flask app with auto-scaling</li>
+                    <li class="list-group-item"><strong>GitHub Integration</strong> - CI/CD auto-deployment</li>
+                    <li class="list-group-item"><strong>Azure Monitor</strong> - Health checks & logging</li>
+                </ul>
+
+                <hr>
+                
+                <h5>🛠 Tech Stack</h5>
+                <div class="row text-center mb-4">
+                    <div class="col-3"><div class="p-2 border rounded">Python</div></div>
+                    <div class="col-3"><div class="p-2 border rounded">Flask</div></div>
+                    <div class="col-3"><div class="p-2 border rounded">Gunicorn</div></div>
+                    <div class="col-3"><div class="p-2 border rounded">Azure</div></div>
+                </div>
+
+                <h5>📚 Cloud Concepts Demonstrated</h5>
+                <table class="table table-bordered">
+                    <thead class="table-light"><tr><th>Concept</th><th>Implementation</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Public Cloud</strong></td><td>Azure App Service runs on shared internet infrastructure</td></tr>
+                        <tr><td><strong>PaaS</strong></td><td>Azure manages OS, runtime; we only deploy Python code</td></tr>
+                        <tr><td><strong>Auto-scaling</strong></td><td>App Service scales based on traffic</td></tr>
+                        <tr><td><strong>CI/CD</strong></td><td>GitHub pushes trigger automatic Azure deployment</td></tr>
+                    </tbody>
+                </table>
+
+                <div class="alert alert-info">
+                    <strong>Health Check:</strong> Visit <code>/health</code> endpoint for Azure monitoring
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
